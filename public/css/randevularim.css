@@ -1,0 +1,63 @@
+body {
+    background-color: #e8f5e9; /* Arka plan rengini yeşil tonlarına yakın yapıyoruz */
+    font-family: 'Lora', sans-serif;
+}
+
+.navbar {
+    background-color: #4caf50; /* Menüyü yeşil yapıyoruz */
+    border-bottom: 3px solid #388e3c;
+    padding: 3px 0; /* Menü yüksekliğini arttırıyoruz */
+}
+
+.navbar a.navbar-brand {
+    font-size: 1.2rem; /* Menünün marka kısmının font boyutunu büyütüyoruz */
+}
+
+.navbar a.nav-link {
+    font-size: 1.1rem; /* Menüdeki bağlantıların font boyutunu arttırıyoruz */
+}
+
+h2 {
+    color: #2c6b3f; /* Başlık rengini yeşil tonlarında yapıyoruz */
+    margin-bottom: 30px;
+    font-size: 2rem; /* Başlık boyutunu büyütüyoruz */
+    text-align: center;
+    margin-top: 50px;
+}
+
+.table {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Tabloya gölge ekliyoruz */
+}
+
+.table-hover tbody tr:hover {
+    background: #f0f8e9; /* Hover rengini yeşil tonlarında yapıyoruz */
+}
+
+.table-dark th {
+    background: #388e3c !important; /* Başlık arka planını yeşil yapıyoruz */
+    color: white;
+}
+
+.status {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.status.pending {
+    background-color: #ffeb3b;
+    color: #212529;
+}
+
+.status.completed {
+    background-color: #28a745;
+    color: white;
+}
+
+.status.cancelled {
+    background-color: #dc3545;
+    color: white;
+}

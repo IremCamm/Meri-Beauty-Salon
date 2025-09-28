@@ -1,0 +1,90 @@
+.navbar {
+    height: 70px;
+    padding: 5px 15px;
+    background-color: #d3dec8;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand img {
+    height: 50px;
+    width: auto;
+}
+
+body {
+    padding-top: 70px;
+    font-family: 'Lora', sans-serif;
+}
+
+.footer, .magaza {
+    background-color: #d3dec8;
+}
+
+.magaza {
+    background-color: #d3dec8;
+}
+
+/* Menü öğelerini sağa yaslama */
+.navbar-nav {
+    margin-left: auto;
+}
+
+/* Menü öğelerini sağa yasla */
+.navbar-collapse {
+    justify-content: flex-end;
+}
+
+/* Mobile uyumlu tasarım */
+@media (max-width: 991px) {
+    .navbar-toggler {
+        margin-left: auto;
+        z-index: 9999; /* Butonu en üstte tut */
+    }
+
+    /* Sağdan açılacak menü için düzeltme */
+    .navbar-collapse {
+        position: fixed; /* Sabit konumlandırma */
+        right: 0;
+        top: 0;
+        height: 100vh;
+        width: 250px;
+        background-color: #d3dec8;
+        display: none; /* Başlangıçta gizle */
+        z-index: 1000; /* Menü en üstte olacak */
+    }
+
+    .navbar-collapse.show {
+        display: block; /* Menü açıldığında göster */
+    }
+
+    .navbar-nav {
+        flex-direction: column; /* Menü öğeleri dikey sıralanacak */
+        padding-top: 50px; /* Logo ile menü arasındaki boşluk */
+    }
+
+    .navbar-toggler-icon {
+        color: black;
+    }
+}
+.card {
+    max-width: 300px; /* Kartların maksimum genişliğini belirleyin */
+    max-height: 300px;
+    margin: 0 auto; /* Kartları yatayda ortalayın */
+}
+
+.card .card-body {
+    padding: 20px; /* İçeriğin daha sıkışık olmasını sağlamak için */
+}
+
+.card h3 {
+    font-size: 20px; /* Başlık boyutunu küçültme */
+}
+
+.card p.price {
+    font-size: 14px; /* Fiyat metnini daha küçük yapma */
+}
+
+.btn {
+    margin-bottom: 20px;
+    font-size: 14px; /* Buton metnini küçültme */
+    padding: 10px 15px; /* Butonun iç paddingini küçültme */
+}

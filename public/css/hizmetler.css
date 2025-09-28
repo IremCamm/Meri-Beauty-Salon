@@ -1,0 +1,132 @@
+.navbar {
+    height: 70px;
+    padding: 5px 15px;
+    background-color: #d3dec8;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand img {
+    height: 50px;
+    width: auto;
+}
+
+body {
+    padding-top: 70px;
+    font-family: 'Lora', sans-serif;
+}
+
+.footer, .magaza {
+    background-color: #d3dec8;
+}
+
+.magaza {
+    background-color: #d3dec8;
+}
+
+/* Menü öğelerini sağa yaslama */
+.navbar-nav {
+    margin-left: auto;
+}
+
+/* Menü öğelerini sağa yasla */
+.navbar-collapse {
+    justify-content: flex-end;
+}
+
+/* Mobile uyumlu tasarım */
+@media (max-width: 991px) {
+    .navbar-toggler {
+        margin-left: auto;
+        z-index: 9999; /* Butonu en üstte tut */
+    }
+
+    /* Sağdan açılacak menü için düzeltme */
+    .navbar-collapse {
+        position: fixed; /* Sabit konumlandırma */
+        right: 0;
+        top: 0;
+        height: 100vh;
+        width: 250px;
+        background-color: #d3dec8;
+        display: none; /* Başlangıçta gizle */
+        z-index: 1000; /* Menü en üstte olacak */
+    }
+
+    .navbar-collapse.show {
+        display: block; /* Menü açıldığında göster */
+    }
+
+    .navbar-nav {
+        flex-direction: column; /* Menü öğeleri dikey sıralanacak */
+        padding-top: 50px; /* Logo ile menü arasındaki boşluk */
+    }
+
+    .navbar-toggler-icon {
+        color: black;
+    }
+}
+/* HİZMETLER BÖLÜMÜ */
+.card {
+    min-height: 550px; /* Kart yüksekliğini sabitle */
+    max-height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* İçeriğin düzgün dağılımı */
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.card-body {
+    flex-grow: 1;
+}
+
+.card img {
+    width: 100%;
+    height: 270px; /* Sabit yükseklik */
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    font-size: 20px;
+    color: #333;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    margin: 10px 0;
+}
+
+.price {
+    font-weight: bold;
+    color: #5a7f4b;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #5a7f4b;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #426034;
+}
+
+.card:hover {
+    transform: scale(1.05); /* Kartı hover yapıldığında büyüt */
+}

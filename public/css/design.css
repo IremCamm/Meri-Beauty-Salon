@@ -1,0 +1,517 @@
+/* Navbar Tasarımı */
+.navbar {
+    height: 70px;
+    padding: 5px 15px;
+    background-color: #d3dec8;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand img {
+    height: 50px;
+    width: auto;
+}
+
+body {
+    padding-top: 70px;
+    font-family: 'Lora', sans-serif;
+}
+
+.footer, .magaza {
+    background-color: #d3dec8;
+}
+
+.magaza {
+    background-color: #d3dec8;
+}
+
+/* Menü öğelerini sağa yaslama */
+.navbar-nav {
+    margin-left: auto;
+}
+
+/* Menü öğelerini sağa yasla */
+.navbar-collapse {
+    justify-content: flex-end;
+}
+
+/* Mobile uyumlu tasarım */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        position: fixed;
+        right: 0;
+        top: 0;
+        height: 100vh;
+        width: 250px;
+        background-color: #d3dec8;
+        display: none;
+        z-index: 1000;
+        padding: 20px; /* Menü içeriği ile kenar boşluğu */
+        box-shadow: -4px 0 8px rgba(0, 0, 0, 0.2);
+        overflow-y: auto;
+    }
+
+    .navbar-collapse.show {
+        display: block;
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+        gap: 15px; /* Menü öğeleri arasında boşluk */
+        padding-top: 30px;
+        margin: 0;
+    }
+
+    .navbar-nav li,
+    .navbar-nav a {
+        text-align: left;
+        font-size: 18px;
+        padding: 8px 10px;
+        width: 100%;
+    }
+
+    .navbar-toggler {
+        margin-left: auto;
+        z-index: 1100;
+    }
+
+    .navbar-toggler-icon {
+        font-size: 24px;
+    }
+
+    /* Açılır menü (dropdown) düzenlemesi */
+    .dropdown-menu {
+        position: static !important;
+        float: none;
+        width: 100%;
+        background-color: transparent;
+        border: none;
+        box-shadow: none;
+        padding-left: 20px;
+    }
+
+    .dropdown-item {
+        padding: 8px 0;
+        font-size: 16px;
+    }
+
+    .dropdown-toggle::after {
+        float: right;
+        margin-top: 7px;
+    }
+}
+
+
+/* Modal için stil */
+#promoModal {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+}
+.modal-content {
+    margin: 5% auto;  /* Broşürü biraz yukarı almak için margin'i 10% olarak ayarladım */
+    width: 80%;
+    max-width: 700px;
+    padding: 20px;
+}
+#closeModal {
+    width: 50px;  /* Buton genişliğini küçültüyorum */
+    height: 30px;  /* Buton yüksekliğini küçültüyorum */
+    padding: 5px;  /* İç boşluğu daraltıyorum */
+    font-size: 12px;  /* Yazı boyutunu küçültüyorum */
+    border-radius: 10%;  /* Butonun yuvarlak olmasını sağlıyorum */
+    line-height:1;  /* Butonun ortalanmasını sağlamak için */
+}
+
+/* Form Kartı */
+.form-container {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    text-align: center;
+}
+
+/* Başlık */
+.form-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input Alanları */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Butonlar */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+/* Giriş Yap Butonu */
+.btn-login {
+    background-color: #2196F3;
+    color: white;
+}
+
+.btn-login:hover {
+    background-color: #1976D2;
+}
+
+/* Kayıt Ol Butonu */
+.btn-register {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-register:hover {
+    background-color: #388E3C;
+}
+
+/* Bağlantılar */
+.form-container a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #2196F3;
+    text-decoration: none;
+}
+
+.form-container a:hover {
+    text-decoration: underline;
+}
+
+.hero-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Sola kaydırmak için */
+    background-color: #d3dec8;
+    padding: 50px;
+    height: 100vh;
+}
+
+.video-container {
+    position: relative;
+    height: 590px;
+    overflow: hidden;
+    left: 20%; /* Videoyu sola kaydırmak için */
+    top: -30px; /* Videoyu yukarıya almak için */
+    width: 100%;
+    max-width: 500px;
+}
+
+.hero-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 10px solid white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.text-container {
+    background: white;
+    padding: 40px;
+    position: absolute;
+    left: 52%; /* Yazıyı sola kaydırmak için */
+    top: 50%;
+    transform: translateY(-50%);
+    border: 5px solid white;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.text-container h2 {
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    margin: 5px 0;
+    color: #333;
+}
+
+.text-container strong {
+    color: black;
+}
+/* Mobil uyumluluk */
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        padding: 20px;
+        height: auto;
+    }
+
+    .video-container {
+        position: relative;
+        top: 0;
+        left: 0;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .text-container {
+        position: relative;
+        left: 0;
+        top: 0;
+        transform: none;
+        margin-top: 20px;
+        width: 100%;
+        max-width: 100%;
+        box-shadow: none;
+        border: none;
+        background: white;
+    }
+
+    .text-container h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .appointment-link {
+        display: block;
+        text-align: center;
+        margin-top: 10px;
+    }
+}
+.about-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 50px 0;
+}
+
+.about-content {
+    max-width: 600px;
+    text-align: center;
+}
+
+.about-title {
+    font-weight: 700;
+    font-size: 28px;
+    color: #343a40;
+}
+
+.divider {
+    width: 80px;
+    height: 3px;
+    background-color: #343a40;
+    margin: 10px auto;
+}
+
+.about-text {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.image-box {
+    max-width: 400px;
+    text-align: center;
+}
+
+.image-box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.appointment-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 16px;
+    color: #333;
+    text-decoration: none;
+}
+
+.appointment-link:hover {
+    text-decoration: underline;
+}
+/* Uzman Kartları */
+.experts-section {
+    background-color: #d3dec8;
+    padding: 80px 0;
+    margin-bottom: -50px;
+}
+.expert-box {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    height: 100%;
+}
+
+.expert-box:hover {
+    transform: scale(1.05);
+}
+
+.expert-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 5px solid #c2d6a4;
+    object-fit: cover;
+    object-position: center;
+}
+
+.expert-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: #5a7f4b;
+    margin-top: 10px;
+}
+
+.expert-info {
+    font-size: 14px;
+    color: #555;
+    margin-top: 5px;
+}
+
+
+
+/* HİZMETLER BÖLÜMÜ */
+.services-section {
+    background: #f8f9fa;
+    padding: 150px 0;
+    margin-top: 50px; /* Uzmanlardan ayırmak için */
+}
+
+.service-box {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    height: 100%;
+}
+
+.service-box:hover {
+    transform: scale(1.05);
+}
+
+.service-img {
+    width: 160px;
+    height: 140px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.service-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+}
+
+.btn-custom {
+    background-color: #5a7f4b;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 15px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: #426034;
+}
+
+.card {
+    min-height: 210px; /* Kartların yüksekliğini sabitler */
+    display: flex;
+    flex-direction: column;
+}
+.card-body {
+    flex-grow: 1;
+}
+
+
+
+/* Genel ayarlar */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 100%; /* Kartların genişliğini %100 yaparak esneklik sağlarız */
+    max-width: 300px; /* Kartların maksimum genişliğini belirleyerek boyutlarını küçültürüz */
+    height: 350px; /* Kartların yüksekliğini sabitleriz */
+    margin: 0 auto; /* Kartların ortalanmasını sağlar */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* İçeriğin düzgün dağılmasını sağlar */
+}
+
+/* Kart içeriği (card-body) */
+.card-body {
+    padding: 15px; /* İçeriği daha kompakt hale getirmek için padding'i küçültürüz */
+    flex-grow: 1; /* İçeriğin büyümesini engeller */
+}
+
+/* Kart başlıkları */
+.card-title {
+    font-size: 18px; /* Başlıkların boyutunu küçültür */
+}
+
+/* Kart açıklamaları */
+.card-text {
+    font-size: 14px; /* Açıklamaların boyutunu küçültür */
+}
+
+/* Buton Hover Efekti */
+.btn-success {
+    background-color: #4caf50;
+    border: none;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #45a049;
+}
+
+/* Kart boyutları */
+.col-md-4 {
+    margin-bottom: 30px;
+}
+
+/* Randevu Al butonunun boyutları */
+.btn.w-80 {
+    width: 100%;
+}
+
+/* Mobil uyumluluk */
+@media (max-width: 768px) {
+    .col-md-4 {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+
